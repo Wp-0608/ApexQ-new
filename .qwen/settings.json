@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(del *)",
+      "Bash(mkdir *)",
+      "Bash(move *)",
+      "Bash(dir *)"
+    ]
+  },
+  "$version": 3
+}

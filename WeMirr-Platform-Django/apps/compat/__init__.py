@@ -1,0 +1,1 @@
+# WeMirr Platform Django - Compat App
